@@ -24,10 +24,10 @@ jobs:
           echo "$PWD/android-ndk-r25c" >> $GITHUB_PATH
 
       - name: Make build.sh executable
-        run: chmod +x ./build.sh
+        run: chmod +x .github/workflows/build.sh
 
       - name: Run build.sh
-        run: ./build.sh
+        run: bash .github/workflows/build.sh
 
       - name: Upload Artifact
         uses: actions/upload-artifact@v4
