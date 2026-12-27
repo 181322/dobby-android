@@ -3,7 +3,7 @@ set -e
 
 # 1. 克隆 Dobby 源码（如果还没有的话）
 if [ ! -d "Dobby" ]; then
-    git clone --depth=1 --branch latest https://github.com/jmpews/Dobby.git Dobby
+    git clone --depth=1 https://github.com/chiteroman/Dobby.git Dobby
 fi
 
 # 2. 配置 CMake
